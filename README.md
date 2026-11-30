@@ -24,9 +24,9 @@ Tested against **Google** and **Instagram**. Updated every **3–5 minutes**.
 
 ## 📊 Live Stats
 
-- 🔹 **Google Working:** 467
-- 🔹 **Instagram Working:** 402
-- 🔹 **Last Update:** 2026-11-30 01:56:33
+- 🔹 **Google Working:** 355
+- 🔹 **Instagram Working:** 361
+- 🔹 **Last Update:** 2026-11-30 02:11:05
 - 🔹 **Update Frequency:** Every 3–5 minutes
 
 ---
